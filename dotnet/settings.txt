@@ -1,0 +1,8 @@
+cd C:\Work\AgentCon\foundry-agentcon-csharp-2\dotnet
+
+$env:FOUNDRY_PROJECT_ENDPOINT="https://mmateev-agentcon-resource.services.ai.azure.com/api/projects/mmateev-agentcon"
+$env:FOUNDRY_TENANT_ID="011cc925-3a67-4284-bbfb-fef189582e99"
+# or: $env:FOUNDRY_TENANT_DOMAIN="mihailmateev.onmicrosoft.com"
+
+dotnet restore
+dotnet run -- "Create a workshop agenda and request missing speaker bios."
